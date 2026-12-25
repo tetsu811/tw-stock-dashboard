@@ -1,6 +1,6 @@
 {
   "date": "20261224",
-  "generated_at": "2026-12-25 00:28:19",
+  "generated_at": "2026-12-26 00:33:26",
   "taiex": {
     "index": 38040.02,
     "change": 768.89,
@@ -180,19 +180,15 @@
     "source": "FinMind"
   },
   "breadth": {
-    "tse_up": 244,
-    "tse_down": 1051,
-    "tse_flat": 111,
+    "tse_up": 876,
+    "tse_down": 362,
+    "tse_flat": 168,
     "otc_up": 477.0,
     "otc_down": 305.0,
     "otc_flat": 89.0,
     "otc_date": "20261224"
   },
   "usd_index": [
-    {
-      "date": "2026-11-26",
-      "close": 99.66
-    },
     {
       "date": "2026-11-27",
       "close": 99.59
@@ -268,13 +264,13 @@
     {
       "date": "2026-12-25",
       "close": 97.98
+    },
+    {
+      "date": "2026-12-26",
+      "close": 98.02
     }
   ],
   "jpy_rate": [
-    {
-      "date": "2026-11-26",
-      "close": 156.04
-    },
     {
       "date": "2026-11-27",
       "close": 156.45
@@ -350,10 +346,14 @@
     {
       "date": "2026-12-25",
       "close": 155.93
+    },
+    {
+      "date": "2026-12-26",
+      "close": 155.79
     }
   ],
   "vix": {
-    "value": 14.97,
+    "value": 14.82,
     "prev_value": 15.68,
     "date": "2026-12-24",
     "chart": [
@@ -475,23 +475,23 @@
       },
       {
         "date": "2026-12-24",
-        "close": 14.97
+        "close": 14.82
       }
     ],
     "source": "Yahoo Finance",
     "status": "ok"
   },
   "futures": {
-    "close": 38306.0,
-    "change": 942.0,
-    "change_pct": 2.52,
-    "volume": 46609.0,
-    "settlement": 38287.0,
-    "open": 37935.0,
-    "high": 38471.0,
-    "low": 37777.0,
-    "contract_month": "202701",
-    "data_date": "20261224"
+    "close": null,
+    "change": null,
+    "change_pct": null,
+    "volume": null,
+    "settlement": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "contract_month": null,
+    "data_date": null
   },
   "margin_ratio": {
     "ratio": null,
@@ -505,15 +505,15 @@
     "week_ago_value": 37.4
   },
   "crypto_fg": {
-    "value": 13,
+    "value": 15,
     "label": "Extreme Fear",
-    "prev_value": 10,
+    "prev_value": 13,
     "prev_label": "Extreme Fear"
   },
   "pcr": {
-    "ratio": 59.95,
-    "put_oi": 133483.0,
-    "call_oi": 106583.0
+    "ratio": null,
+    "put_oi": null,
+    "call_oi": null
   },
   "us10y": {
     "value": 5.028,
@@ -646,57 +646,43 @@
   },
   "futures_oi": {
     "foreign": {
-      "change": -1467,
-      "oi": -99484
+      "change": null,
+      "oi": null
     },
     "trust": {
-      "change": 2252,
-      "oi": 98617
+      "change": null,
+      "oi": null
     },
     "dealer": {
-      "change": -646,
-      "oi": -2671
+      "change": null,
+      "oi": null
     },
     "total": {
-      "change": 139,
-      "oi": -3538
+      "change": null,
+      "oi": null
     }
   },
   "sentiment": {
-    "micro_sentiment": -35.67,
-    "micro_sentiment_prev": -22.78,
+    "micro_sentiment": null,
+    "micro_sentiment_prev": null,
     "mini_sentiment": -35.67,
     "mini_sentiment_prev": -22.78,
-    "pcr_today": 125.24,
-    "pcr_prev": 75.65,
-    "micro_sentiment_chart": [
-      {
-        "date": "2026-12-24",
-        "close": -35.67
-      }
-    ],
+    "pcr_today": null,
+    "pcr_prev": null,
+    "micro_sentiment_chart": [],
     "mini_sentiment_chart": [
       {
         "date": "2026-12-24",
         "close": -35.67
       }
     ],
-    "pcr_chart": [
-      {
-        "date": "2026-12-24",
-        "close": 59.95
-      }
-    ]
+    "pcr_chart": []
   },
   "on_rrp": {
-    "value": 1.415,
-    "date": "2026-12-23",
-    "prev_value": 0.262,
+    "value": 0.85,
+    "date": "2026-12-24",
+    "prev_value": 1.415,
     "chart": [
-      {
-        "date": "2026-11-10",
-        "close": 0.152
-      },
       {
         "date": "2026-11-12",
         "close": 0.25
@@ -812,6 +798,10 @@
       {
         "date": "2026-12-23",
         "close": 1.415
+      },
+      {
+        "date": "2026-12-24",
+        "close": 0.85
       }
     ]
   }
