@@ -1,198 +1,194 @@
 {
-  "date": "20261224",
-  "generated_at": "2026-12-26 00:33:26",
+  "date": "20261228",
+  "generated_at": "2026-12-29 04:00:25",
   "taiex": {
-    "index": 38040.02,
-    "change": 768.89,
-    "change_pct": 2.06,
-    "volume": 588294518817.0,
-    "prev_volume": 732987265306.0,
-    "volume_change": -19.74,
-    "date": "20261224"
+    "index": 37870.34,
+    "change": -169.68,
+    "change_pct": -0.45,
+    "volume": 546716153171.0,
+    "prev_volume": 588294518817.0,
+    "volume_change": -7.07,
+    "date": "20261228"
   },
   "institutional": {
-    "foreign_buy": 231380197372.0,
-    "foreign_sell": 206080338002.0,
-    "foreign_net": 25299859370.0,
-    "foreign_prev_net": 10437493070.0,
-    "trust_buy": 45657146287.0,
-    "trust_sell": 50646818834.0,
-    "trust_net": -4989672547.0,
-    "trust_prev_net": -9511529290.0,
-    "dealer_net": 1450511336.0,
-    "dealer_buy": 6356116924.0,
-    "dealer_sell": 4905605588.0
+    "foreign_buy": 211731384630.0,
+    "foreign_sell": 210025233442.0,
+    "foreign_net": 1706151188.0,
+    "foreign_prev_net": null,
+    "trust_buy": 36280516600.0,
+    "trust_sell": 33936378746.0,
+    "trust_net": 2344137854.0,
+    "trust_prev_net": null,
+    "dealer_net": -346991547.0,
+    "dealer_buy": 3363083280.0,
+    "dealer_sell": 3710074827.0
   },
   "foreign_top10": {
     "top_buy": [
       {
-        "stock_id": "2880",
-        "stock_name": "華南金",
-        "buy": 143047,
-        "sell": 15792,
-        "net": 127256
-      },
-      {
         "stock_id": "2891",
         "stock_name": "中信金",
-        "buy": 144028,
-        "sell": 23939,
-        "net": 120089
+        "buy": 95067,
+        "sell": 19224,
+        "net": 75843
       },
       {
-        "stock_id": "2886",
-        "stock_name": "兆豐金",
-        "buy": 101676,
-        "sell": 12632,
-        "net": 89044
-      },
-      {
-        "stock_id": "00406A",
-        "stock_name": "主動中信台灣收益",
-        "buy": 122496,
-        "sell": 43461,
-        "net": 79035
-      },
-      {
-        "stock_id": "00403A",
-        "stock_name": "主動統一升級50",
-        "buy": 56354,
-        "sell": 16839,
-        "net": 39515
-      },
-      {
-        "stock_id": "00981A",
-        "stock_name": "主動統一台股增長",
-        "buy": 71101,
-        "sell": 37984,
-        "net": 33116
+        "stock_id": "2880",
+        "stock_name": "華南金",
+        "buy": 30179,
+        "sell": 12885,
+        "net": 17294
       },
       {
         "stock_id": "2618",
         "stock_name": "長榮航",
-        "buy": 26449,
-        "sell": 5973,
-        "net": 20475
+        "buy": 19529,
+        "sell": 5550,
+        "net": 13979
       },
       {
-        "stock_id": "1303",
-        "stock_name": "南亞",
-        "buy": 49235,
-        "sell": 29016,
-        "net": 20219
+        "stock_id": "2886",
+        "stock_name": "兆豐金",
+        "buy": 28292,
+        "sell": 17894,
+        "net": 10398
       },
       {
-        "stock_id": "2890",
-        "stock_name": "永豐金",
-        "buy": 28238,
-        "sell": 13886,
-        "net": 14352
+        "stock_id": "00712",
+        "stock_name": "復華富時不動產",
+        "buy": 10417,
+        "sell": 169,
+        "net": 10248
       },
       {
-        "stock_id": "00405A",
-        "stock_name": "主動富邦台灣龍耀",
-        "buy": 15971,
-        "sell": 3057,
-        "net": 12914
+        "stock_id": "2881",
+        "stock_name": "富邦金",
+        "buy": 14569,
+        "sell": 4623,
+        "net": 9946
+      },
+      {
+        "stock_id": "4904",
+        "stock_name": "遠傳",
+        "buy": 9790,
+        "sell": 2283,
+        "net": 7507
+      },
+      {
+        "stock_id": "4915",
+        "stock_name": "致伸",
+        "buy": 9265,
+        "sell": 2054,
+        "net": 7211
+      },
+      {
+        "stock_id": "00981A",
+        "stock_name": "主動統一台股增長",
+        "buy": 56920,
+        "sell": 50050,
+        "net": 6871
+      },
+      {
+        "stock_id": "5388",
+        "stock_name": "中磊",
+        "buy": 25913,
+        "sell": 20302,
+        "net": 5610
       }
     ],
     "top_sell": [
       {
-        "stock_id": "6505",
-        "stock_name": "台塑化",
-        "buy": 5079,
-        "sell": 29273,
-        "net": -24194
+        "stock_id": "2887",
+        "stock_name": "台新新光金",
+        "buy": 12541,
+        "sell": 39635,
+        "net": -27095
       },
       {
-        "stock_id": "2303",
-        "stock_name": "聯電",
-        "buy": 13732,
-        "sell": 27669,
-        "net": -13936
+        "stock_id": "2105",
+        "stock_name": "正新",
+        "buy": 3181,
+        "sell": 21825,
+        "net": -18644
+      },
+      {
+        "stock_id": "00631L",
+        "stock_name": "元大台灣50正2",
+        "buy": 46798,
+        "sell": 62098,
+        "net": -15300
       },
       {
         "stock_id": "3702",
         "stock_name": "大聯大",
-        "buy": 7827,
-        "sell": 20174,
-        "net": -12347
+        "buy": 12311,
+        "sell": 26140,
+        "net": -13829
       },
       {
-        "stock_id": "2408",
-        "stock_name": "南亞科",
-        "buy": 11637,
-        "sell": 21578,
-        "net": -9941
+        "stock_id": "00406A",
+        "stock_name": "主動中信台灣收益",
+        "buy": 128810,
+        "sell": 142332,
+        "net": -13522
+      },
+      {
+        "stock_id": "00919",
+        "stock_name": "群益台灣精選高息",
+        "buy": 5928,
+        "sell": 17055,
+        "net": -11127
+      },
+      {
+        "stock_id": "2882",
+        "stock_name": "國泰金",
+        "buy": 5559,
+        "sell": 15732,
+        "net": -10173
+      },
+      {
+        "stock_id": "2883",
+        "stock_name": "凱基金",
+        "buy": 10143,
+        "sell": 18730,
+        "net": -8587
       },
       {
         "stock_id": "2610",
         "stock_name": "華航",
-        "buy": 3866,
-        "sell": 13184,
-        "net": -9318
+        "buy": 7938,
+        "sell": 15579,
+        "net": -7641
       },
       {
-        "stock_id": "6770",
-        "stock_name": "力積電",
-        "buy": 10759,
-        "sell": 19392,
-        "net": -8633
-      },
-      {
-        "stock_id": "2301",
-        "stock_name": "光寶科",
-        "buy": 2634,
-        "sell": 10335,
-        "net": -7702
-      },
-      {
-        "stock_id": "2464",
-        "stock_name": "盟立",
-        "buy": 9585,
-        "sell": 16664,
-        "net": -7079
-      },
-      {
-        "stock_id": "2317",
-        "stock_name": "鴻海",
-        "buy": 6353,
-        "sell": 13377,
-        "net": -7023
-      },
-      {
-        "stock_id": "2887",
-        "stock_name": "台新新光金",
-        "buy": 32128,
-        "sell": 38987,
-        "net": -6859
+        "stock_id": "2890",
+        "stock_name": "永豐金",
+        "buy": 11914,
+        "sell": 18811,
+        "net": -6897
       }
     ],
-    "data_date": "20261224"
+    "data_date": "20261228"
   },
   "margin": {
-    "margin_balance": 8542124.0,
-    "margin_change": -21024,
-    "margin_balance_amount": 420395390000.0,
-    "short_balance": 240891.0,
-    "short_change": 15675,
-    "date": "2026-12-24",
+    "margin_balance": 8543195.0,
+    "margin_change": 1072,
+    "margin_balance_amount": 417733738000.0,
+    "short_balance": 218324.0,
+    "short_change": -22567,
+    "date": "2026-12-28",
     "source": "FinMind"
   },
   "breadth": {
     "tse_up": 876,
     "tse_down": 362,
     "tse_flat": 168,
-    "otc_up": 477.0,
-    "otc_down": 305.0,
-    "otc_flat": 89.0,
-    "otc_date": "20261224"
+    "otc_up": 275.0,
+    "otc_down": 523.0,
+    "otc_flat": 76.0,
+    "otc_date": "20261228"
   },
   "usd_index": [
-    {
-      "date": "2026-11-27",
-      "close": 99.59
-    },
     {
       "date": "2026-11-28",
       "close": 99.55
@@ -268,13 +264,13 @@
     {
       "date": "2026-12-26",
       "close": 98.02
+    },
+    {
+      "date": "2026-12-29",
+      "close": 98.04
     }
   ],
   "jpy_rate": [
-    {
-      "date": "2026-11-27",
-      "close": 156.45
-    },
     {
       "date": "2026-11-28",
       "close": 156.3
@@ -350,17 +346,17 @@
     {
       "date": "2026-12-26",
       "close": 155.79
+    },
+    {
+      "date": "2026-12-29",
+      "close": 156.04
     }
   ],
   "vix": {
-    "value": 14.82,
-    "prev_value": 15.68,
-    "date": "2026-12-24",
+    "value": 15.63,
+    "prev_value": 14.82,
+    "date": "2026-12-28",
     "chart": [
-      {
-        "date": "2026-11-13",
-        "close": 19.3
-      },
       {
         "date": "2026-11-16",
         "close": 22.91
@@ -476,54 +472,54 @@
       {
         "date": "2026-12-24",
         "close": 14.82
+      },
+      {
+        "date": "2026-12-28",
+        "close": 15.63
       }
     ],
     "source": "Yahoo Finance",
     "status": "ok"
   },
   "futures": {
-    "close": null,
-    "change": null,
-    "change_pct": null,
-    "volume": null,
-    "settlement": null,
-    "open": null,
-    "high": null,
-    "low": null,
-    "contract_month": null,
-    "data_date": null
+    "close": 37980.0,
+    "change": -307.0,
+    "change_pct": -0.8,
+    "volume": 58185.0,
+    "settlement": 37983.0,
+    "open": 37966.0,
+    "high": 38500.0,
+    "low": 37309.0,
+    "contract_month": "202701",
+    "data_date": "20261228"
   },
   "margin_ratio": {
     "ratio": null,
-    "date": "20261224"
+    "date": "20261228"
   },
   "cnn_fg": {
-    "value": 54.3,
+    "value": 52.5,
     "label": "neutral",
-    "prev_value": 48.7,
+    "prev_value": 54.3,
     "prev_label": null,
-    "week_ago_value": 37.4
+    "week_ago_value": 43.3
   },
   "crypto_fg": {
-    "value": 15,
+    "value": 13,
     "label": "Extreme Fear",
-    "prev_value": 13,
+    "prev_value": 16,
     "prev_label": "Extreme Fear"
   },
   "pcr": {
-    "ratio": null,
-    "put_oi": null,
-    "call_oi": null
+    "ratio": 44.2,
+    "put_oi": 245422.0,
+    "call_oi": 298610.0
   },
   "us10y": {
-    "value": 5.028,
+    "value": 5.034,
     "prev_value": 5.028,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "chart": [
-      {
-        "date": "2026-11-12",
-        "close": 5.103
-      },
       {
         "date": "2026-11-13",
         "close": 5.154
@@ -639,6 +635,10 @@
       {
         "date": "2026-12-24",
         "close": 5.028
+      },
+      {
+        "date": "2026-12-28",
+        "close": 5.034
       }
     ],
     "source": "Yahoo Finance",
@@ -646,47 +646,53 @@
   },
   "futures_oi": {
     "foreign": {
-      "change": null,
-      "oi": null
+      "change": 716,
+      "oi": -98632
     },
     "trust": {
-      "change": null,
-      "oi": null
+      "change": -300,
+      "oi": 98317
     },
     "dealer": {
-      "change": null,
-      "oi": null
+      "change": -667,
+      "oi": -3340
     },
     "total": {
-      "change": null,
-      "oi": null
+      "change": -251,
+      "oi": -3655
     }
   },
   "sentiment": {
-    "micro_sentiment": null,
+    "micro_sentiment": -34.19,
     "micro_sentiment_prev": null,
-    "mini_sentiment": -35.67,
-    "mini_sentiment_prev": -22.78,
-    "pcr_today": null,
+    "mini_sentiment": -34.19,
+    "mini_sentiment_prev": null,
+    "pcr_today": 82.19,
     "pcr_prev": null,
-    "micro_sentiment_chart": [],
-    "mini_sentiment_chart": [
+    "micro_sentiment_chart": [
       {
-        "date": "2026-12-24",
-        "close": -35.67
+        "date": "2026-12-28",
+        "close": -34.19
       }
     ],
-    "pcr_chart": []
+    "mini_sentiment_chart": [
+      {
+        "date": "2026-12-28",
+        "close": -34.19
+      }
+    ],
+    "pcr_chart": [
+      {
+        "date": "2026-12-28",
+        "close": 44.2
+      }
+    ]
   },
   "on_rrp": {
     "value": 0.85,
-    "date": "2026-12-24",
-    "prev_value": 1.415,
+    "date": "2026-12-28",
+    "prev_value": 0.85,
     "chart": [
-      {
-        "date": "2026-11-12",
-        "close": 0.25
-      },
       {
         "date": "2026-11-13",
         "close": 0.325
@@ -801,6 +807,10 @@
       },
       {
         "date": "2026-12-24",
+        "close": 0.85
+      },
+      {
+        "date": "2026-12-28",
         "close": 0.85
       }
     ]
