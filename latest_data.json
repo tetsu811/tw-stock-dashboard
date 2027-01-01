@@ -1,6 +1,6 @@
 {
   "date": "20261231",
-  "generated_at": "2027-01-01 01:10:15",
+  "generated_at": "2027-01-02 01:21:30",
   "taiex": {
     "index": 38835.27,
     "change": -240.64,
@@ -180,19 +180,15 @@
     "source": "FinMind"
   },
   "breadth": {
-    "tse_up": 661,
-    "tse_down": 566,
-    "tse_flat": 179,
+    "tse_up": 655,
+    "tse_down": 581,
+    "tse_flat": 170,
     "otc_up": 499.0,
     "otc_down": 285.0,
     "otc_flat": 87.0,
     "otc_date": "20261231"
   },
   "usd_index": [
-    {
-      "date": "2026-12-03",
-      "close": 98.85
-    },
     {
       "date": "2026-12-05",
       "close": 98.99
@@ -268,13 +264,13 @@
     {
       "date": "2027-01-01",
       "close": 98.32
+    },
+    {
+      "date": "2027-01-02",
+      "close": 98.42
     }
   ],
   "jpy_rate": [
-    {
-      "date": "2026-12-03",
-      "close": 155.24
-    },
     {
       "date": "2026-12-05",
       "close": 155.08
@@ -350,10 +346,14 @@
     {
       "date": "2027-01-01",
       "close": 156.65
+    },
+    {
+      "date": "2027-01-02",
+      "close": 156.66
     }
   ],
   "vix": {
-    "value": 18.77,
+    "value": 17.69,
     "prev_value": 16.82,
     "date": "2026-12-31",
     "chart": [
@@ -475,48 +475,48 @@
       },
       {
         "date": "2026-12-31",
-        "close": 18.77
+        "close": 17.69
       }
     ],
     "source": "Yahoo Finance",
     "status": "ok"
   },
   "futures": {
-    "close": 38870.0,
-    "change": -320.0,
-    "change_pct": -0.82,
-    "volume": 38445.0,
-    "settlement": 38875.0,
-    "open": 38425.0,
-    "high": 39205.0,
-    "low": 38424.0,
-    "contract_month": "202701",
-    "data_date": "20261231"
+    "close": null,
+    "change": null,
+    "change_pct": null,
+    "volume": null,
+    "settlement": null,
+    "open": null,
+    "high": null,
+    "low": null,
+    "contract_month": null,
+    "data_date": null
   },
   "margin_ratio": {
     "ratio": null,
     "date": "20261231"
   },
   "cnn_fg": {
-    "value": 39.5,
+    "value": 40.7,
     "label": "fear",
-    "prev_value": 44.4,
+    "prev_value": 40.8,
     "prev_label": null,
     "week_ago_value": 52.4
   },
   "crypto_fg": {
     "value": 19,
     "label": "Extreme Fear",
-    "prev_value": 10,
+    "prev_value": 19,
     "prev_label": "Extreme Fear"
   },
   "pcr": {
-    "ratio": 54.12,
-    "put_oi": 94208.0,
-    "call_oi": 93048.0
+    "ratio": null,
+    "put_oi": null,
+    "call_oi": null
   },
   "us10y": {
-    "value": 5.181,
+    "value": 5.2,
     "prev_value": 5.056,
     "date": "2026-12-31",
     "chart": [
@@ -638,7 +638,7 @@
       },
       {
         "date": "2026-12-31",
-        "close": 5.181
+        "close": 5.2
       }
     ],
     "source": "Yahoo Finance",
@@ -646,57 +646,43 @@
   },
   "futures_oi": {
     "foreign": {
-      "change": 1547,
-      "oi": -102910
+      "change": null,
+      "oi": null
     },
     "trust": {
-      "change": -354,
-      "oi": 100317
+      "change": null,
+      "oi": null
     },
     "dealer": {
-      "change": -158,
-      "oi": -3574
+      "change": null,
+      "oi": null
     },
     "total": {
-      "change": 1035,
-      "oi": -6167
+      "change": null,
+      "oi": null
     }
   },
   "sentiment": {
-    "micro_sentiment": -40.14,
-    "micro_sentiment_prev": -47.35,
+    "micro_sentiment": null,
+    "micro_sentiment_prev": null,
     "mini_sentiment": -40.14,
     "mini_sentiment_prev": -47.35,
-    "pcr_today": 101.25,
-    "pcr_prev": 73.16,
-    "micro_sentiment_chart": [
-      {
-        "date": "2026-12-31",
-        "close": -40.14
-      }
-    ],
+    "pcr_today": null,
+    "pcr_prev": null,
+    "micro_sentiment_chart": [],
     "mini_sentiment_chart": [
       {
         "date": "2026-12-31",
         "close": -40.14
       }
     ],
-    "pcr_chart": [
-      {
-        "date": "2026-12-31",
-        "close": 54.12
-      }
-    ]
+    "pcr_chart": []
   },
   "on_rrp": {
-    "value": 0.6,
-    "date": "2026-12-30",
-    "prev_value": 0.725,
+    "value": 22.276,
+    "date": "2026-12-31",
+    "prev_value": 0.6,
     "chart": [
-      {
-        "date": "2026-11-17",
-        "close": 0.351
-      },
       {
         "date": "2026-11-18",
         "close": 0.331
@@ -812,6 +798,10 @@
       {
         "date": "2026-12-30",
         "close": 0.6
+      },
+      {
+        "date": "2026-12-31",
+        "close": 22.276
       }
     ]
   }
